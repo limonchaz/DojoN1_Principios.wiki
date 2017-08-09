@@ -1,7 +1,9 @@
-# Bienvenido al prototipo de documentación de Indigo
+# Bienvenido a la documentación del proyecto [NOMBRE_DEL_PROYECTO]
+
+Proporciona la descripción del proyecto
 
 ```
-#!Reemplazar por el contenido
+#!Eliminar este texto
 
 Todos los documentos a los que se hagan referencia en esta wiki, deberán estar en la sección de descargas, y/o disponibles en la carpeta del "drive del proyecto", no deberán existir documentos en otros sitios sin especificarse, como puede ser el caso de dropbox.
 ```
