@@ -22,29 +22,7 @@ Solo cuando existan.
 
 ## [Ambientes](https://bitbucket.org/indigomx/documentacion/wiki/Ambientes)
 
-```
-#!Reemplazar por el contenido
-
-Se deberá proporcionar toda la información requerida para emplear un ambiente y objetivo principal
-de cada ambiente
-
-Algunos ejemplos pueden ser:
-
-* Integración
-* QA
-* Producción
-```
-
-
 ## [Directorio](https://bitbucket.org/indigomx/documentacion/wiki/Directorio)
-
-```
-#!Reemplazar por el contenido
-
-El directorio deberá proporcionar la información de los involucrados que es importante
-tener en consideración para el equipo en caso, de contingencias, dudas, etc.
-```
-
 
 ## [Minutas]()
 ```
