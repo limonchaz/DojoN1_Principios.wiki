@@ -20,7 +20,7 @@ Todos los documentos a los que se hagan referencia en esta wiki, deberán estar 
 Solo cuando existan.
 ```
 
-## [Ambientes](https://bitbucket.org/PaolaS/documentacion/wiki/Ambientes)
+## [Ambientes](https://bitbucket.org/indigomx/documentacion/wiki/Ambientes)
 
 ```
 #!Reemplazar por el contenido
