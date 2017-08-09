@@ -7,7 +7,6 @@ Proporciona la descripción del proyecto
 
 Todos los documentos a los que se hagan referencia en esta wiki, deberán estar en la sección de descargas, y/o disponibles en la carpeta del "drive del proyecto", no deberán existir documentos en otros sitios sin especificarse, como puede ser el caso de dropbox.
 ```
-* Definir la estructura de carpetas default de los proyectos.
 
 ## [Arquitectura](https://bitbucket.org/indigomx/documentacion/wiki/ERS:%20Arquitectura)
 
