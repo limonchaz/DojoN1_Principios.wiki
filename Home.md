@@ -49,10 +49,7 @@ tener en consideración para el equipo en caso, de contingencias, dudas, etc.
 ## [Minutas]()
 ```
 #!Reemplazar por el contenido
-* Se puede crear una página para listar el link a los documentos en drive
-* Se puede direccionar con un link a la carpeta del proyecto en drive
-* Se puede crear una tabla para tener información de cada minuta sin abrir el documento y opcionalmente
-seleccionar el documento para abrirlo en drive.
+* Se deberá colocar el link a la carpeta del drive donde se colocan las minutas
 
 ```
 
