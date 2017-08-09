@@ -30,10 +30,8 @@ de cada ambiente
 
 Algunos ejemplos pueden ser:
 
-* Desarrollo
-* Demo
+* Integración
 * QA
-* Pruebas
 * Producción
 ```
 
