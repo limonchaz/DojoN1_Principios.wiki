@@ -1,9 +1,9 @@
 # Especificación de Requerimientos de Software
 
-## [**1. Introducción**](https://bitbucket.org/PaolaS/documentacion/wiki/ERS:%20Introducci%C3%B3n)
+## [**1. Introducción**]()
 
-## [**2. Descripción genereal**](https://bitbucket.org/PaolaS/documentacion/wiki/ERS:%20Descripci%C3%B3n%20general)
+## [**2. Descripción genereal**]()
 
-## [**3. Requisitos Específicos**](https://bitbucket.org/PaolaS/documentacion/wiki/ERS:%20Funciones%20del%20Producto)
+## [**3. Requisitos Específicos**]()
 
-## [**4. Apéndices**](https://bitbucket.org/PaolaS/documentacion/wiki/ERS:%20Ap%C3%A9ndices)
+## [**4. Apéndices**]()
