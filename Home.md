@@ -9,7 +9,7 @@ Todos los documentos a los que se hagan referencia en esta wiki, deberán estar 
 
 ## [Arquitectura](https://bitbucket.org/indigomx/documentacion/wiki/ERS:%20Arquitectura)
 
-## [Diseño de bajo nivel](https://bitbucket.org/PaolaS/documentacion/wiki/Dise%C3%B1o%20de%20bajo%20nivel)
+## [Diseño de bajo nivel](https://bitbucket.org/indigomx/documentacion/wiki/Dise%C3%B1o%20de%20bajo%20nivel)
 
 ## [ERS](https://bitbucket.org/PaolaS/documentacion/wiki/ERS:%20Especificaci%C3%B3n%20de%20Requerimientos%20de%20Software)
 
