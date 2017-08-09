@@ -1,0 +1,14 @@
+# Ambientes #
+
+
+```
+#!Reemplazar por el contenido
+
+Aquí se deberá colocar toda la información importante para usar cualquier ambiente definido para el proyecto y los usos que se deben dar a cada uno.
+```
+
+* [**Integración**](): Es el ambiente donde se integran los cambios de desarrollo de forma interna.
+
+* [**QA**](): Es el ambiente que es proporcionado por el cliente o por Indigo para realizar demostración de los avances al usuario.
+
+* [**Producción**](): Es el ambiente final donde será desplegada la aplicación para su acceso a todos los usuarios finales.
