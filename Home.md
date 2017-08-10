@@ -37,6 +37,7 @@ Solo cuando existan.
 #!Reemplazar por el contenido
 
 Solo cuando el proceso/procesos default sea modificado se generará la página a la que se deberá consultar para ver la info.
+En caso de tratarse de un workflow estandarizado en Indigo se usará el link a la imagen del git workflow en drive o bitbucket
 ```
 
 ## Wiki features
