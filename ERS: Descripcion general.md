@@ -5,11 +5,13 @@
 #!Reemplazar por el contenido
 
 En esta sección se deberá colocar un link al documento de la propuesta técnica en la carpeta del proyecto en drive
+esto es obligatorio.
 ```
 
 ## **2.4 Restricciones**
 ```
 #!Reemplazar por el contenido
+Esta sección es obligatoria para cada restricción existente, las que no aplican deberán omitirse.
 
 Esta subsección describira aquellas limitaciones que se imponen sobre los desarrolladores del producto:
 * Políticas de la empresa
