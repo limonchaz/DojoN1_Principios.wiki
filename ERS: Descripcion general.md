@@ -9,7 +9,7 @@ En esta sección se deberá colocar un link al documento de la propuesta técnic
 
 ## **2.4 Restricciones**
 ```
-#!txt
+#!Reemplazar por el contenido
 
 Esta subsección describira aquellas limitaciones que se imponen sobre los desarrolladores del producto:
 * Políticas de la empresa
@@ -23,4 +23,12 @@ Esta subsección describira aquellas limitaciones que se imponen sobre los des
 * Requisitos de habilidad
 * Criticalidad de la aplicación
 * Consideraciones acerca de la seguridad
+```
+
+## **2.6 Requisitos futuros**
+```
+#!Reemplazar por el contenido
+Esta sección es opcional
+
+En esta sección se esbozarán futuras mejoras al sistema, que podrán analizarse e implementarse en un futuro.
 ```
