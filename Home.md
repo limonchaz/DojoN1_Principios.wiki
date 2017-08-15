@@ -16,14 +16,6 @@ Todos los documentos a los que se hagan referencia en esta wiki, deberán estar 
 
 ## [Servicios de terceros]()
 
-
-```
-#!mvn
-
-mvn  install
-```
-
-
 ## [Ambientes](https://bitbucket.org/indigomx/documentacion/wiki/Ambientes)
 
 ## [Directorio](https://bitbucket.org/indigomx/documentacion/wiki/Directorio)
