@@ -1,7 +1,5 @@
 # Directorio #
 
-# Directorio #
-
 ```
 #!Reemplazar por el contenido
 
