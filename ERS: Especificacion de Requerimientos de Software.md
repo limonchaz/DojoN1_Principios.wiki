@@ -4,6 +4,6 @@
 
 ## [**2. Descripción general**](https://bitbucket.org/indigomx/indvalid/wiki/ERS:%20Descripcion%20general)
 
-## [**3. Requisitos Específicos**](https://bitbucket.org/indigomx/indvalid/wiki/ERS:%20Requerimientos%20Funcionales)
+## [**3. Requerimientos Específicos**](https://bitbucket.org/indigomx/indvalid/wiki/ERS:%20Requerimientos%20Funcionales)
 
 ## [**4. Apéndices**]()
