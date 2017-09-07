@@ -4,7 +4,7 @@
 ```
 #!Modificar por el contenido
 
-![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/4033122441-PO.jpg)Proporciona la descripción del proyecto
+Product Owner debes proporciona la descripción del proyecto
 ```
 
 
