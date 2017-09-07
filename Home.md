@@ -8,13 +8,13 @@ Proporciona la descripción del proyecto
 Todos los documentos a los que se hagan referencia en esta wiki, deberán estar en la sección de descargas, y/o disponibles en la carpeta del "drive del proyecto", no deberán existir documentos en otros sitios sin especificarse, como puede ser el caso de dropbox.
 ```
 
-## [Arquitectura](https://bitbucket.org/indigomx/documentacion/wiki/ERS:%20Arquitectura)
+## ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/3614276490-TL.jpg)[Arquitectura](https://bitbucket.org/indigomx/documentacion/wiki/ERS:%20Arquitectura)
 
-## [Diseño de bajo nivel](https://bitbucket.org/indigomx/documentacion/wiki/Dise%C3%B1o%20de%20bajo%20nivel)
+## ![Team.jpg](https://bitbucket.org/repo/p49EnKq/images/1705497919-Team.jpg)[Diseño de bajo nivel](https://bitbucket.org/indigomx/documentacion/wiki/Dise%C3%B1o%20de%20bajo%20nivel)
 
-## [ERS](https://bitbucket.org/indigomx/documentacion/wiki/ERS:%20Especificacion%20de%20Requerimientos%20de%20Software)
+## ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/2325114922-PO.jpg)[ERS](https://bitbucket.org/indigomx/documentacion/wiki/ERS:%20Especificacion%20de%20Requerimientos%20de%20Software)
 
-## [Servicios de terceros]()
+## ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/4145074034-TL.jpg)[Servicios de terceros]()
 ```
 #!Reemplazar por el contenido
 
@@ -22,18 +22,18 @@ Solo si existen.
 ```
 
 
-## [Ambientes](https://bitbucket.org/indigomx/documentacion/wiki/Ambientes)
+## ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/3153307031-TL.jpg)[Ambientes](https://bitbucket.org/indigomx/documentacion/wiki/Ambientes)
 
-## [Directorio](https://bitbucket.org/indigomx/documentacion/wiki/Directorio)
+## ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/3406300166-PO.jpg)[Directorio](https://bitbucket.org/indigomx/documentacion/wiki/Directorio)
 
-## [Minutas]()
+## ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/260158952-PO.jpg)[Minutas]()
 ```
 #!Reemplazar por el contenido
 * Se deberá colocar el link a la carpeta del drive donde se colocan las minutas
 
 ```
 
-## [Proceso: [nombre del workflow]]()
+## ![Team.jpg](https://bitbucket.org/repo/p49EnKq/images/1357286701-Team.jpg)[Proceso: [nombre del workflow]]()
 ```
 #!Reemplazar por el contenido
 
