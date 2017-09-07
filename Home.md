@@ -1,6 +1,12 @@
 # Bienvenido a la documentación del proyecto [NOMBRE_DEL_PROYECTO]
 
-Proporciona la descripción del proyecto
+
+```
+#!Modificar por el contenido
+
+![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/4033122441-PO.jpg)Proporciona la descripción del proyecto
+```
+
 
 ```
 #!Eliminar este texto
