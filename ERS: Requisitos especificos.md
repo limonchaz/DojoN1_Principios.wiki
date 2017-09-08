@@ -63,7 +63,7 @@ Esta sección es opcional (un criterio para usarla puede ser la complejidad o es
 Esta sección puede omitirse si no existen restricciones de diseño en caso contrario es obligatoria.
 ```
 
-## [**3.6 Cumplimiento de normar**]()
+## [**3.6 Cumplimiento de normas**]()
 
 ```
 #!Reemplazar por el contenido
