@@ -1,4 +1,4 @@
-# ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/2637396002-PO.jpg)**Especificación de Requerimientos de Software**
+# ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/2637396002-PO.jpg) ![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2088921695-requeried-32x32.png)**Especificación de Requerimientos de Software**
 
 La especificación de requerimientos de software está fundamentada en el estándar de la [IEEE 830](https://bitbucket.org/indigomx/documentacion/downloads/ieee830.pdf), se deberá implementar siguiendo las [buenas prácticas](https://bitbucket.org/indigomx/documentacion/downloads/IEEE%20Recommended%20Practice%20For%20Software%20Requirements%20Specifications!.pdf) recomendadas, a esto se suma la revisión y el trabajo del comité de arquitectura bajo esquemas ágiles, dando como resultado la presente sección sección.
 
