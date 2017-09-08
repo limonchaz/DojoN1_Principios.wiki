@@ -1,4 +1,4 @@
-# ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/4231495897-PO.jpg)Directorio #
+# ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/4231495897-PO.jpg) ![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2088921695-requeried-32x32.png)Directorio #
 
 Esta sección contiene los nombres de todas las personas relacionadas al proyecto, así como los datos de contacto (teléfono, correo, skype, etc), nombre de la empresa a la que pertenece y rol o cargo. 
 
