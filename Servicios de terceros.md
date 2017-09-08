@@ -22,3 +22,4 @@ La siguiente tabla contiene las columnas más utilizada, pero deberán ser ajust
 Nombre del servicio |Usuario        | Password        | Puerto       |      Host              | IP           |
 --------------------|-------------- | ----------------| -------------| -----------------------| -------------|
 Servicio 1          |usuario        | A3YzU5ODE5      | 2525         |  smtp.postmarkapp.com  |  127.0.0.1   |
+Servicio 2          |usuario        | A3YzU5ODE5      | 2525         |  smtp.postmarkapp.com  |  127.0.0.1   |
