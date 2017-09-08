@@ -7,14 +7,9 @@
 Product Owner debes proporciona la descripción del proyecto
 ```
 
-
-```
-#!Eliminar este texto
-
 Todos los documentos a los que se hagan referencia en esta wiki, deberán estar en la sección de descargas, y/o
 disponibles en la carpeta del "drive del proyecto", no deberán existir documentos en otros sitios 
-sin especificarse, como puede ser el caso de dropbox.
-```
+sin especificarse.
 
 ## ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/3614276490-TL.jpg)[Arquitectura](https://bitbucket.org/indigomx/documentacion/wiki/ERS:%20Arquitectura)
 
@@ -23,12 +18,6 @@ sin especificarse, como puede ser el caso de dropbox.
 ## ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/2325114922-PO.jpg)[ERS](https://bitbucket.org/indigomx/documentacion/wiki/ERS:%20Especificacion%20de%20Requerimientos%20de%20Software)
 
 ## ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/4145074034-TL.jpg)[Servicios de terceros](https://bitbucket.org/indigomx/documentacion/wiki/Servicios%20de%20terceros)
-```
-#!Reemplazar por el contenido
-
-Solo si existen.
-```
-
 
 ## ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/3153307031-TL.jpg)[Ambientes](https://bitbucket.org/indigomx/documentacion/wiki/Ambientes)
 
@@ -37,8 +26,8 @@ Solo si existen.
 ## ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/260158952-PO.jpg)[Minutas]()
 ```
 #!Reemplazar por el contenido
-* Se deberá colocar el link a la carpeta del drive donde se colocan las minutas
-
+* Se deberá colocar el link a la carpeta del drive del proyecto donde se colocan las minutas. Adicionalmente
+se puede crear una página para tener un acceso rápido a las minutas en un orden deseado, pero es opcional.
 ```
 
 ## ![Team.jpg](https://bitbucket.org/repo/p49EnKq/images/1357286701-Team.jpg)[Proceso: [nombre del workflow]]()
