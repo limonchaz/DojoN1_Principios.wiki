@@ -21,7 +21,7 @@ sistema implementado será el deseado.
 * **Trazables**: La ERS es trazable si se conoce el origen cada requisito y se facilita la referencia de cada requisito a los componentes del diseño y de la implementación.
 
 
-## [**3.1 Interfaces Externas**]()
+## ![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2872343201-optional-32x32.png)[**3.1 Interfaces Externas**]()
 ```
 #!Reemplazar por el contenido
 Se describirán los requisitos que afecten a la interfaz de usuario,
@@ -30,9 +30,9 @@ interfaz con otros sistemas (hardware y software) e interfaces de comunicaciones
 Esta sección se pude omitir solo cuando no existen interfaces externas, en caso contrario es obligatoria.
 ```
 
-## [**3.2 Requerimientos Funcionales**](https://bitbucket.org/PaolaS/documentacion/wiki/ERS:%20Requerimientos%20Funcionales)
+## ![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2088921695-requeried-32x32.png)[**3.2 Requerimientos Funcionales**](https://bitbucket.org/PaolaS/documentacion/wiki/ERS:%20Requerimientos%20Funcionales)
 
-## [**3.3 Requisitos de rendimiento**]()
+## ![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2872343201-optional-32x32.png)[**3.3 Requisitos de rendimiento**]()
 ```
 #!Reemplazar por el contenido
 
@@ -48,14 +48,14 @@ espera almacenar (decenas, cientos, miles o millones).
 
 Esta sección se puede omitir si no existen requisitos de rendimiento, en caso contrario es obligatoria.
 ```
-## [**3.4 Requerimientos lógicos en base de datos**]()
+## ![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2872343201-optional-32x32.png)[**3.4 Requerimientos lógicos en base de datos**]()
 ```
 #!Reemplazar por el contenido
 
 Esta sección es opcional (un criterio para usarla puede ser la complejidad o especialización del requerimiento).
 ```
 
-## [**3.5 Restricciones de diseño**]()
+## ![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2872343201-optional-32x32.png)[**3.5 Restricciones de diseño**]()
 
 ```
 #!Reemplazar por el contenido
@@ -63,7 +63,7 @@ Esta sección es opcional (un criterio para usarla puede ser la complejidad o es
 Esta sección puede omitirse si no existen restricciones de diseño en caso contrario es obligatoria.
 ```
 
-## [**3.6 Cumplimiento de normas**]()
+## ![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2872343201-optional-32x32.png)[**3.6 Cumplimiento de normas**]()
 
 ```
 #!Reemplazar por el contenido
@@ -73,7 +73,7 @@ Todo aquello que restrinja las decisiones relativas al diseño de la aplicación
 * Limitaciones del hardware, etc
 ```
 
-## [**3.7 Atributos del sistema**]()
+## ![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2872343201-optional-32x32.png)[**3.7 Atributos del sistema**]()
 ```
 #!Reemplazar por el contenido
 
