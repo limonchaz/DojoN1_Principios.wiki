@@ -9,7 +9,18 @@ y realizar las pruebas que demuestren si el sistema satisface, o no, los requisi
 
 Todo requisito aquí específicado describirá comportamientos externos del sistema, 
 perceptibles por parte de los usuarios, operadores  y  otros  sistemas.  
-Esta  es  la sección mas larga e importante de la ERS. 
+Esta  es  la sección mas larga e importante de la ERS.
+
+Los requisitos deberán poseer las siguientes características:
+* Corrección: La ERS es correcta si y sólo si todo requisito que figura aquí, una corrección al ERS implica que el
+sistema implementado será el deseado.
+* Sin ambigüedades: Cada requisito tiene una sola interpretación (emplear gráficos o notaciones formales y glosario para aclarar).
+* Completos: Todos los requisitos relevantes son incluidos en la ERS
+* Consistentes: Los requisitos no puede ser contradictorios, de lo contrario no pueden ser implementados.
+* Clasificados: Se clasificarán por el criterio conveniente, importancia, estabilidad, opcionales, esenciales, etc.
+* **Verificables: La ERS es verificable si y solo si todos sus requisitos son verificables.**
+* Modificables: La ERS es modificable si y solo si se encuentra estructurada de forma que los cambios a los requisitos se pueden realizar de forma fácil, completa y consistente.
+Trazables: La ERS es trazable si se conoce el origen cada requisito y se facilita la referencia de cada requisito a los componentes del diseño y de la implementación.
 ```
 
 ## [**3.1 Interfaces Externas**]()
