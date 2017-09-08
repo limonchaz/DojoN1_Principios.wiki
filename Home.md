@@ -1,6 +1,5 @@
 # Bienvenido a la documentación del proyecto [NOMBRE_DEL_PROYECTO]
 
-
 ## Wiki features
 
 Los roles de los participantes de los proyectos en Indigo (Team Leader, Product Owner, Project Manager y Equipo de Desarrollo), están representados por la imagen correspondiente.
@@ -18,7 +17,7 @@ la sección.
 
 [Bitbucket documentation](https://confluence.atlassian.com/display/BITBUCKET/Use+a+wiki) has more information about how using a wiki in [tuto-wiki](https://bitbucket.org/tutorials/markdowndemo).
 
-## Descripción del proyecto ##
+## Descripción del proyecto
 
 ```
 #!Modificar por el contenido
