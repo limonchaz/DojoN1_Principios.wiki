@@ -37,3 +37,11 @@ requerimientos:
 ## [**3. Requerimientos específicos**](https://bitbucket.org/indigomx/documentacion/wiki/ERS:%20Requisitos%20especificos)
 
 ## [**4. Apéndices**]()
+
+```
+#!Reemplazar por el contenido
+
+Puede contener todo tipo de información relevante para la ERS, pero que propiamente no forme parte de la ERS, como:
+Formatos de entrada salida, resultados de análisis de costos, etc.
+
+```
