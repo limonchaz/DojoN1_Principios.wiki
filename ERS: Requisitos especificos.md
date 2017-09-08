@@ -90,7 +90,7 @@ Deberá especificarse que tipos de usuario están autorizados, o no, a realizar 
 y como se implementarán los mecanismos de seguridad (por ejemplo, por medio de un login y password).
 ```
 
-## [**3.8 Otros requisitos**]()
+## ![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2872343201-optional-32x32.png)[**3.8 Otros requisitos**]()
 
 ```
 #!Reemplazar por el contenido
