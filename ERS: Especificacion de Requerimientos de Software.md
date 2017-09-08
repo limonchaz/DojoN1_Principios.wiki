@@ -34,9 +34,9 @@ requerimientos:
 
 
 
-## [**3. Requerimientos específicos**](https://bitbucket.org/indigomx/documentacion/wiki/ERS:%20Requisitos%20especificos)
+## ![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2088921695-requeried-32x32.png)[**3. Requerimientos específicos**](https://bitbucket.org/indigomx/documentacion/wiki/ERS:%20Requisitos%20especificos)
 
-## [**4. Apéndices**]()
+## ![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2872343201-optional-32x32.png)[**4. Apéndices**]()
 
 ```
 #!Reemplazar por el contenido
