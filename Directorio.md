@@ -1,21 +1,25 @@
-# Directorio #
+# ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/4231495897-PO.jpg)Directorio #
+
+Esta sección contiene los nombres de todas las personas relacionadas al proyecto, así como los datos de contacto (teléfono, correo, etc), nombre de la empresa a la que pertenece y rol o cargo. 
+
+Los datos deberán mantenerse vigentes.
 
 ```
 #!Reemplazar por el contenido
 
-Se recomienda los datos de la tabla pero se deberá agregar tantos como sean requeridos y eliminar los que no sean utilizados
+Se recomienda los datos de la tabla pero se deberá agregar tantos como sean requeridos y eliminar los que no sean utilizados, incluso de ser requerido, se puede generar otro directorio muy particular del proyecto (de clientes por ejemplo).
 ```
 
-Nombre        | Email        | Teléfono     |      Rol     |
-------------- | -------------| -------------| -------------|
-Content Cell  | Content Cell |              |              |
-Content Cell  | Content Cell |              |              |
-Content Cell  | Content Cell |              |              |
-Content Cell  | Content Cell |              |              |
-Content Cell  | Content Cell |              |              |
-Content Cell  | Content Cell |              |              |
-Content Cell  | Content Cell |              |              |
-Content Cell  | Content Cell |              |              |
-Content Cell  | Content Cell |              |              |
-Content Cell  | Content Cell |              |              |
-Content Cell  | Content Cell |              |              |
+Nombre        | Email        | Teléfono     | Empresa      |     Rol     |
+------------- | -------------| -------------| -------------|-------------|
+Content Cell  | Content Cell |              |              |             |
+Content Cell  | Content Cell |              |              |             |
+Content Cell  | Content Cell |              |              |             |
+Content Cell  | Content Cell |              |              |             |
+Content Cell  | Content Cell |              |              |             |
+Content Cell  | Content Cell |              |              |             |
+Content Cell  | Content Cell |              |              |             |
+Content Cell  | Content Cell |              |              |             |
+Content Cell  | Content Cell |              |              |             |
+Content Cell  | Content Cell |              |              |             |
+Content Cell  | Content Cell |              |              |             |
