@@ -11,6 +11,14 @@ Si es necesario se debe hacer referencia a documentos o sitios que contengan la 
 
 ## Datos de los servicios ##
 
+
+```
+#!Reemplazar por el contenido
+
+La siguiente tabla contiene las columnas más utilizada, pero deberán ser ajustadas en cada proyecto
+```
+
+
 Nombre del servicio |Usuario        | Password        | Puerto       |      Host              | IP           |
 --------------------|-------------- | ----------------| -------------| -----------------------| -------------|
 Servicio 1          |usuario        | A3YzU5ODE5      | 2525         |  smtp.postmarkapp.com  |  127.0.0.1   |
