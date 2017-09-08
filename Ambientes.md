@@ -7,7 +7,7 @@
 Aquí se deberá colocar toda la información importante para usar cualquier ambiente definido para el proyecto y los usos que se deben dar a cada uno.
 ```
 
-* [**Integración**](): Es el ambiente donde se integran los cambios de desarrollo de forma interna.
+* [**Integración**](https://bitbucket.org/indigomx/documentacion/wiki/Ambientes:%20Integracion): Es el ambiente donde se integran los cambios de desarrollo de forma interna.
 
 * [**QA**](): Es el ambiente que es proporcionado por el cliente o por Indigo para realizar demostración de los avances al usuario.
 
