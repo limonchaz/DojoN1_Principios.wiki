@@ -1,4 +1,4 @@
-# ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/3733870869-PO.jpg)**3 Requisitos específicos** #
+# ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/3733870869-PO.jpg) ![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2088921695-requeried-32x32.png) **3 Requisitos específicos** #
 
 Esta sección contiene los requisitos a un nivel de detalle suficiente como para permitir a los diseñadores 
 diseñar un sistema que satisfaga estos requisitos, y que permita al equipo de pruebas planificar
