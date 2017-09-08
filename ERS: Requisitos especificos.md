@@ -18,7 +18,7 @@ sistema implementado será el deseado.
 * Completos: Todos los requisitos relevantes son incluidos en la ERS
 * Consistentes: Los requisitos no puede ser contradictorios, de lo contrario no pueden ser implementados.
 * Clasificados: Se clasificarán por el criterio conveniente, importancia, estabilidad, opcionales, esenciales, etc.
-* **Verificables: La ERS es verificable si y solo si todos sus requisitos son verificables.**
+* Verificables: La ERS es verificable si y solo si todos sus requisitos son verificables.
 * Modificables: La ERS es modificable si y solo si se encuentra estructurada de forma que los cambios a los requisitos se pueden realizar de forma fácil, completa y consistente.
 Trazables: La ERS es trazable si se conoce el origen cada requisito y se facilita la referencia de cada requisito a los componentes del diseño y de la implementación.
 ```
