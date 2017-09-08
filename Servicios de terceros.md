@@ -1,4 +1,4 @@
-# ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/4115243646-TL.jpg)Servicios de terceros #
+# ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/4115243646-TL.jpg) ![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2088921695-requeried-32x32.png)Servicios de terceros #
 
 ## Descripción de los servicios de terceros que se utilizan en el proyecto ##
 
