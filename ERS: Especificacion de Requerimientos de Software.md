@@ -34,6 +34,6 @@ requerimientos:
 
 
 
-## [**3. Requerimientos específicos**]()
+## [**3. Requerimientos específicos**](https://bitbucket.org/indigomx/documentacion/wiki/ERS:%20Requisitos%20especificos)
 
 ## [**4. Apéndices**]()
