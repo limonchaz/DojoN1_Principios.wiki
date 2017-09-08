@@ -6,16 +6,6 @@
 Product Owner debes proporciona la descripción del proyecto
 ```
 
-### Los roles de los participantes de los proyectos en Indigo (Team Leader, Product Owner, Project Manager y Equipo de Desarrollo), están representados por la imagen correspondiente. ###
-
-En esta wiki, cada sección existente, es responsabilidad del rol con el que se esté relacionando 
-la sección.
-
-* ![Team.jpg](https://bitbucket.org/repo/p49EnKq/images/1705497919-Team.jpg) **Miembros del equipo de desarrollo** 
-* ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/3614276490-TL.jpg) **Líder técnico**
-* ![PM.jpg](https://bitbucket.org/repo/p49EnKq/images/2476828793-PM.jpg) **Gerente de producto**
-* ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/2325114922-PO.jpg) **Dueño del producto**
-
 Todos los documentos a los que se hagan referencia en esta wiki, deberán estar en la sección de descargas, y/o
 disponibles en la carpeta del "drive del proyecto", no deberán existir documentos en otros sitios 
 sin especificarse.
@@ -46,10 +36,3 @@ se puede crear una página para tener un acceso rápido a las minutas en un orde
 Solo cuando el proceso/procesos default sea modificado se generará la página a la que se deberá consultar para ver la info.
 En caso de tratarse de un workflow estandarizado en Indigo se usará el link a la imagen del git workflow en drive o bitbucket
 ```
-
-## Wiki features
-[tuto-wiki](https://bitbucket.org/tutorials/markdowndemo)
-
-[all wiki pages](https://bitbucket.org/indigomx/documentacion/wiki/browse/)
-
-[Bitbucket documentation](https://confluence.atlassian.com/display/BITBUCKET/Use+a+wiki) has more information about how using a wiki.
