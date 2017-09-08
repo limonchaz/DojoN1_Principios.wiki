@@ -9,7 +9,7 @@ La especificación de requerimientos de software está fundamentada en el están
 
 En esta sección se proporciona una introdcción a todo el documento de Especificación de Requisitos Software(ERS). 
 Consta de varias subsecciones que son opcionales:
-* Propósito
+* Propósito (es obligatorio)
 * Ámbito del sistema
 * Definiciones
 * Referencias
@@ -27,12 +27,10 @@ requerimientos:
 * Perspectiva del producto
 * Funciones del producto
 * Características de los usuarios
-* Restricciones
+* Restricciones (es obligatorio)
 * Suposiciones y dependencias
 * Requisitos futuros
 ```
-
-
 
 ## ![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2088921695-requeried-32x32.png)[**3. Requerimientos específicos**](https://bitbucket.org/indigomx/documentacion/wiki/ERS:%20Requisitos%20especificos)
 
