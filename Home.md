@@ -1,11 +1,20 @@
 # Bienvenido a la documentación del proyecto [NOMBRE_DEL_PROYECTO]
 
-
 ```
 #!Modificar por el contenido
 
 Product Owner debes proporciona la descripción del proyecto
 ```
+
+### Los roles de los participantes de los proyectos en Indigo (Team Leader, Product Owner, Project Manager y Equipo de Desarrollo), están representados por la imagen correspondiente. ###
+
+En esta wiki, cada sección existente, es responsabilidad del rol con el que se esté relacionando 
+la sección.
+
+* ![Team.jpg](https://bitbucket.org/repo/p49EnKq/images/1705497919-Team.jpg) **Miembros del equipo de desarrollo** 
+* ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/3614276490-TL.jpg) **Líder técnico**
+* ![PM.jpg](https://bitbucket.org/repo/p49EnKq/images/2476828793-PM.jpg) **Gerente de producto**
+* ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/2325114922-PO.jpg) **Dueño del producto**
 
 Todos los documentos a los que se hagan referencia en esta wiki, deberán estar en la sección de descargas, y/o
 disponibles en la carpeta del "drive del proyecto", no deberán existir documentos en otros sitios 
