@@ -15,7 +15,7 @@ Si es necesario se debe hacer referencia a documentos o sitios que contengan la 
 ```
 #!Reemplazar por el contenido
 
-La siguiente tabla contiene las columnas más utilizada, pero deberán ser ajustadas en cada proyecto
+La siguiente tabla contiene las columnas más utilizadas, pero deberán ser ajustadas en cada proyecto
 ```
 
 
