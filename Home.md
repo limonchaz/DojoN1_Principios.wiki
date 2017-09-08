@@ -1,4 +1,4 @@
-# ![logoIndigo.jpg](https://bitbucket.org/repo/p49EnKq/images/1775903739-logoIndigo.jpg)Bienvenido a la documentación del proyecto [NOMBRE_DEL_PROYECTO]
+# Bienvenido a la documentación del proyecto [NOMBRE_DEL_PROYECTO]
 
 
 ```
