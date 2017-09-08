@@ -11,7 +11,9 @@ Product Owner debes proporciona la descripción del proyecto
 ```
 #!Eliminar este texto
 
-Todos los documentos a los que se hagan referencia en esta wiki, deberán estar en la sección de descargas, y/o disponibles en la carpeta del "drive del proyecto", no deberán existir documentos en otros sitios sin especificarse, como puede ser el caso de dropbox.
+Todos los documentos a los que se hagan referencia en esta wiki, deberán estar en la sección de descargas, y/o
+disponibles en la carpeta del "drive del proyecto", no deberán existir documentos en otros sitios 
+sin especificarse, como puede ser el caso de dropbox.
 ```
 
 ## ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/3614276490-TL.jpg)[Arquitectura](https://bitbucket.org/indigomx/documentacion/wiki/ERS:%20Arquitectura)
