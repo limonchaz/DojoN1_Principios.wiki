@@ -29,7 +29,7 @@ Todos los documentos a los que se hagan referencia en esta wiki, deberán estar 
 disponibles en la carpeta del "drive del proyecto", no deberán existir documentos en otros sitios 
 sin especificarse.
 
-## ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/3614276490-TL.jpg)![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/3873379613-requeried-32x32.png)[Arquitectura](./ERS:%20Arquitectura)
+## ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/3614276490-TL.jpg)![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/3873379613-requeried-32x32.png)[Arquitectura](./ERS_Arquitectura)
 
 ## ![Team.jpg](https://bitbucket.org/repo/p49EnKq/images/1705497919-Team.jpg)![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/1654896195-optional-32x32.png)[Diseño de bajo nivel](./DisenoDeBajoNivel)
 
