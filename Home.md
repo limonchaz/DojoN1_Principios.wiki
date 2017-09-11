@@ -31,7 +31,7 @@ sin especificarse.
 
 ## ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/3614276490-TL.jpg)![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/3873379613-requeried-32x32.png)[Arquitectura](./ERS:%20Arquitectura)
 
-## ![Team.jpg](https://bitbucket.org/repo/p49EnKq/images/1705497919-Team.jpg)![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/1654896195-optional-32x32.png)[Diseño de bajo nivel](./Diseno_de_bajo_nivel)
+## ![Team.jpg](https://bitbucket.org/repo/p49EnKq/images/1705497919-Team.jpg)![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/1654896195-optional-32x32.png)[Diseño de bajo nivel](./DisenoDeBajoNivel)
 
 ## ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/2325114922-PO.jpg)![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/1511140603-requeried-32x32.png)[ERS](./ERS:%20Especificacion%20de%20Requerimientos%20de%20Software)
 
