@@ -30,7 +30,7 @@ interfaz con otros sistemas (hardware y software) e interfaces de comunicaciones
 Esta sección se pude omitir solo cuando no existen interfaces externas, en caso contrario es obligatoria.
 ```
 
-## ![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2088921695-requeried-32x32.png)[**3.2 Requerimientos Funcionales**](https://bitbucket.org/PaolaS/documentacion/wiki/ERS:%20Requerimientos%20Funcionales)
+## ![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2088921695-requeried-32x32.png)[**3.2 Requerimientos Funcionales**](./ERS__RE_RequerimientosFuncionales)
 
 ## ![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2872343201-optional-32x32.png)[**3.3 Requisitos de rendimiento**]()
 ```
