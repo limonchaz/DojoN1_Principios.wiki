@@ -2,10 +2,10 @@
 ```
 #!Reemplazar esto por el contenido real
 
-En esta seccion se proporcionara una introduccion a todo el documento deEspecicacion de Requisitos Software(ERS).
+En esta sección se proporcionará una introducción a todo el documento de Especicación de Requisitos Software(ERS).
 Consta de varias subsecciones
 ```
-### 1.3 [Definiciones acrónimos y abreviaturas](https://bitbucket.org/indigomx/documentacion/wiki/ERS:%20Definiciones%20acr%C3%B3nimos%20y%20abreviaturas)
+### 1.3 [Definiciones acrónimos y abreviaturas](./ERS_DefinicionesAcronimosYAbreviaturas)
 
 ### 1.4 Referencias
 ```
