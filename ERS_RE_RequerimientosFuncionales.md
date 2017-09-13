@@ -49,6 +49,14 @@ Se deberá, eso sí justificarse el porque de tal elección.
 ## [Diagrama de requerimientos]()
 
 ## Historias de usuario
+
+
+```
+#!Eliminar cuando se tenga el contenido
+
+Deberán proporcionar el link a las historias de usuario en Jira o a los documentos en Drive que las contengan según se defina en cada proyecto (o ambos si es el caso).
+```
+
 1. [Historia 1]()
     1. Caso de uso 1
     2. Caso de uso 2
