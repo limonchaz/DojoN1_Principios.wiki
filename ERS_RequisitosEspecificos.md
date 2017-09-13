@@ -4,9 +4,9 @@ Esta sección contiene los requisitos a un nivel de detalle suficiente como para
 diseñar un sistema que satisfaga estos requisitos, y que permita al equipo de pruebas planificar
 y realizar las pruebas que demuestren si el sistema satisface, o no, los requisitos. 
 
-Todo requisito aquí específicado describirá comportamientos externos del sistema, 
+Todo requisito aquí específicado deberá describir comportamientos externos del sistema, 
 perceptibles por parte de los usuarios, operadores  y  otros  sistemas.  
-Esta  es  la sección mas larga e importante de la ERS.
+Esta  es  la sección más larga e importante del ERS.
 
 Los requisitos deberán poseer las siguientes características:
 
@@ -38,10 +38,10 @@ Esta sección se pude omitir solo cuando no existen interfaces externas, en caso
 
 Se detallarán los requisitos relacionados con la carga que se espera tenga que  soportar  el  sistema.  
 Por  ejemplo, el número de terminales, el número esperado de usuarios simultáneamente conectados,
-número de transacciones por segundo que deberá soportar el sistema, etc.
+número de transacciones por segundo que deberá soportar el sistema, etc.
 
 También si es necesario, se especificarán los requisitos de datos, es decir, aquellos requisitos que afecten
-a la información que se guardará en la base de  datos.  
+a la información que se guardará en la base de  datos.  
 
 Por  ejemplo,  la  frecuencia  de  uso,  las  capacidades  de  acceso  y la cantidad de registros que se 
 espera almacenar (decenas, cientos, miles o millones).
