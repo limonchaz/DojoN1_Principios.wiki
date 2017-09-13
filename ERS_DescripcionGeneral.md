@@ -13,17 +13,17 @@ esto es obligatorio.
 #!Reemplazar por el contenido
 Esta sección es obligatoria para cada restricción existente, las que no aplican deberán omitirse.
 
-Esta subsección describira aquellas limitaciones que se imponen sobre los desarrolladores del producto:
-* Políticas de la empresa
+Esta subsección describirá aquellas limitaciones que se imponen sobre los desarrolladores del producto:
+* Políticas de la empresa
 * Limitaciones del hardware
 * Interfaces con otras aplicaciones
 * Operaciones paralelas
-* Funciones de auditora
+* Funciones de auditoría
 * Funciones de control
 * Lenguaje(s) de programación
-* Protocolos de comunicación
+* Protocolos de comunicación
 * Requisitos de habilidad
-* Criticalidad de la aplicación
+* Criticalidad de la aplicación
 * Consideraciones acerca de la seguridad
 ```
 
