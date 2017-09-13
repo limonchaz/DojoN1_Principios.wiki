@@ -4,7 +4,7 @@ Esta sección contiene los requisitos a un nivel de detalle suficiente como para
 diseñar un sistema que satisfaga estos requisitos, y que permita al equipo de pruebas planificar
 y realizar las pruebas que demuestren si el sistema satisface, o no, los requisitos. 
 
-Todo requisito aquí específicado deberá describir comportamientos externos del sistema, 
+Todo requisito aquí especificado deberá describir comportamientos externos del sistema, 
 perceptibles por parte de los usuarios, operadores  y  otros  sistemas.  
 Esta  es  la sección más larga e importante del ERS.
 
