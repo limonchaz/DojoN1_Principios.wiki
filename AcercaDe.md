@@ -36,7 +36,6 @@ la sección.
 ## ¿Cómo funciona esta wiki? ##
 
 1. Clona esta wiki en tu repositorio empleando git.
-
 ```
 #!git
 
@@ -52,7 +51,6 @@ Opción 2
 3. Copiar manualmente las páginas (archivos “.md") de la wiki plantilla a la carpeta donde colgaste tu wiki (copy/paste)
 4. Subir cambios a tu wiki: git push origin master 
 ```
-
 2. Cada rol deberá atender las secciones obligatorias que le corresponden.
 3. El resto del equipo puede contribuir a cualquier sección en coordinación con el responsable asignado.
 4. La documentación deberá estar actualizada
