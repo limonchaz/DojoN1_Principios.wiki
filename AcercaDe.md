@@ -32,10 +32,11 @@ la sección.
 3. Se proporciona como referencia el documento [Prácticas recomendadas](https://bitbucket.org/indigomx/documentacion/downloads/IEEE%20Recommended%20Practice%20For%20Software%20Requirements%20Specifications!.pdf) para tener una definición clara y precisa de cada sección (consúltalo si existen dudas).
 
 
-## Estructura de la documentación ##    
-
-
 ## ¿Cómo funciona esta wiki? ##
+1. Cada rol deberá atender las secciones obligatorias que le corresponden
+2. El resto del equipo puede contribuir a cualquier sección en coordinación con el responsable asignado.
+3. La documentación deberá estar actualizada
+4. Clona esta wiki en tu repositorio empleando git.
 
 
 ## Nomenclatura de las páginas de la wiki ##
@@ -46,7 +47,7 @@ la sección.
 
 
 ```
-#!Ejemplo: no boorar el contenido
+#!Ejemplo: no borrar el contenido
 
 Pagina: NuevaPagina
 ERS_Introduccion -> Corresponde a una subsección del ERS llamada Introduccion (sin caracteres especiales) 
