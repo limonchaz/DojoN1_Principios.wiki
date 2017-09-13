@@ -1,5 +1,9 @@
 # Acerca del Estándar de Documentación #
 
+El estándar de documentación es parte del trabajo realizado por el comité de arquitectura, donde se realizó el trabajo de evaluación de las herramientas y procesos pertinentes, dando como resultado, el presente estándar.
+
+Si consideras que tienes alguna aportación que realizar a este trabajo deberás participar en el comité presentando tu propuesta para ser evaluada y realizar los ajustes o modificaciones necesarios al presente estándar. Puedes enviar tus propuestas al canal de [slack](https://dsindigo-it.slack.com/messages/C5X1HH76V)
+
 * Versión: 2.0 [Documentación ágil, que aporta valor funcional]
 * Última modificación: 13/09/2017
 * Dar: [Proceso de mejora]()
@@ -26,9 +30,16 @@ la sección.
 
 1. Estructura de la documentación
     1. Estandar [IEEE 830](https://bitbucket.org/indigomx/documentacion/downloads/ieee830.pdf)
+    Se utiliza como base el estándar IEEE 830, sobre el cual se evaluaron las sección que aportan valor en el desarrollo de aplicaciones en Indigo, apegados a los procesos. La premisa de la estructura en este estándar, fue evaluar el valor que aporta cada sección y cuando es obligatorio y cuando es opcional que exista, de igual forma se determinó mediante el comité el rol que es responsable de mantener actualizada y correcta la información para el resto del equipo.
     2. [Prácticas recomendadas](https://bitbucket.org/indigomx/documentacion/downloads/IEEE%20Recommended%20Practice%20For%20Software%20Requirements%20Specifications!.pdf) para implementar el estándar [IEEE](https://www.ieee.org/index.html) 830
+    Se proporciona como referencia el documento de "Prácticas recomendadas" para tener una definición clara y precisa de cada sección.
+    
 2. ¿Cómo funciona esta wiki?
 3. Nomenclatura de las páginas de la wiki
+* Nombrar una página: 
+    1. Los nombres de las páginas no deberán contener caracteres especiales
+    2. Los nombres de las páginas deberán emplear la notación de camello
+    3. Los nombre de las páginas deberán reemplazar los espacios en blanco por guión bajo y reservar el uso de estos para indicar cuando una página corresponde a una sub sección de otra
 4. 
 
 ## [Glosario Índigo](./Glosario)
