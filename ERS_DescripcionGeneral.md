@@ -1,4 +1,4 @@
-# 2 Descripción general #
+# ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/2325114922-PO.jpg)![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/1654896195-optional-32x32.png) 2 Descripción general #
 
 * [Propuesta técnica]()
 ```
