@@ -1,5 +1,9 @@
 # Acerca del Estándar de Documentación #
 
+Versión: 2.0 [Documentación ágil, que aporta valor funcional]
+Última modificación: 13/09/2017
+Dar: [Proceso de mejora]()
+
 ## Wiki features
 
 Los roles de los participantes de los proyectos en Indigo (Team Leader, Product Owner, Project Manager y Equipo de Desarrollo), están representados por la imagen correspondiente.
