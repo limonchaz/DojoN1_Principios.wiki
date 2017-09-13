@@ -27,17 +27,20 @@ la sección.
 * ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/2325114922-PO.jpg) **Dueño del producto**
 
 ## Fundamentos de esta documentación ##
+
 1. Se utiliza como base el estándar [IEEE 830](https://bitbucket.org/indigomx/documentacion/downloads/ieee830.pdf), sobre el cual se evaluaron las secciones que aportan valor en el desarrollo de aplicaciones en Indigo. La premisa de la estructura en este estándar es: **Desarrollar las secciones marcadas como obligatorias porque aportan valor e implementar las secciones opcionales, solo si se consideran útiles en el contexto de cada proyecto**. 
 2. Se determinó mediante el comité, el rol que es responsable de mantener la información: actualizada y correcta para el resto del equipo (se indica mediante el ícono del lado izquierdo en casa sección).
 3. Se proporciona como referencia el documento [Prácticas recomendadas](https://bitbucket.org/indigomx/documentacion/downloads/IEEE%20Recommended%20Practice%20For%20Software%20Requirements%20Specifications!.pdf) para tener una definición clara y precisa de cada sección (consúltalo si existen dudas).
 
 
 ## ¿Cómo funciona esta wiki? ##
+
 1. Clona esta wiki en tu repositorio empleando git.
 2. Cada rol deberá atender las secciones obligatorias que le corresponden.
 3. El resto del equipo puede contribuir a cualquier sección en coordinación con el responsable asignado.
 4. La documentación deberá estar actualizada
 5. Usa la nomenclatura de nombrado de páginas si decides crear una nueva
+6. Emplea siempre rutas relativas cuando hagas referencia a páginas internas en la wiki (empleando ./NombreDeLaPagina)
 
 
 ## Nomenclatura de nombrado de páginas ##
