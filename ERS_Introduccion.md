@@ -11,5 +11,5 @@ Consta de varias subsecciones
 ```
 #!Reemplazar esto por el contenido real
 
-En esta subsección se mostrara una lista completa de todos los documentos referenciados en la ERS si es que existen.
+En esta subsección se mostrará una lista completa de todos los documentos referenciados en la ERS si es que existen.
 ```
