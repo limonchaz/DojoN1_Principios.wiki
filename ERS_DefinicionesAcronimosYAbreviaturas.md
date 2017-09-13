@@ -4,7 +4,7 @@
 ```
 #!Reemplazar esto por el contenido real
 
-En esta subsección se defiran todos los términos, acronimos y abreviaturas utilizadas en la ERS.
+En esta subsección se deben definir todos los términos, acrónimos y abreviaturas utilizadas en la ERS.
 ```
 
 ## Términos
