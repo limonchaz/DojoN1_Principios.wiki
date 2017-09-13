@@ -1,6 +1,6 @@
 # ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/2325114922-PO.jpg)![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/1654896195-optional-32x32.png) 2 Descripción general #
 
-* [Propuesta técnica]()
+* ![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/3873379613-requeried-32x32.png)[Propuesta técnica]()
 ```
 #!Reemplazar por el contenido
 
@@ -8,7 +8,7 @@ En esta sección se deberá colocar un link al documento de la propuesta técnic
 esto es obligatorio.
 ```
 
-## **2.4 Restricciones**
+## ![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/1654896195-optional-32x32.png)**2.4 Restricciones**
 ```
 #!Reemplazar por el contenido
 Esta sección es obligatoria para cada restricción existente, las que no aplican deberán omitirse.
@@ -27,7 +27,7 @@ Esta subsección describira aquellas limitaciones que se imponen sobre los des
 * Consideraciones acerca de la seguridad
 ```
 
-## **2.6 Requisitos futuros**
+## ![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/1654896195-optional-32x32.png)**2.6 Requisitos futuros**
 ```
 #!Reemplazar por el contenido
 Esta sección es opcional
