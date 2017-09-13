@@ -17,7 +17,7 @@ Consta de varias subsecciones que son opcionales:
 ```
 
 
-## ![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2872343201-optional-32x32.png)[**2. Descripción general**]()
+## ![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2872343201-optional-32x32.png)[**2. Descripción general**](./ERS_DescripcionGeneral)
 
 ```
 #!Reemplazar por el contenido
