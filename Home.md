@@ -35,7 +35,7 @@ sin especificarse.
 
 ## ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/2325114922-PO.jpg)![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/1511140603-requeried-32x32.png)[ERS](./EspecificacionDeRequerimientosDeSoftware)
 
-## ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/4145074034-TL.jpg)![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/1266067817-requeried-32x32.png)[Servicios de terceros](./Servicios%20de%20terceros)
+## ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/4145074034-TL.jpg)![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/1266067817-requeried-32x32.png)[Servicios de terceros](./ServiciosDeTerceros)
 
 ## ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/3153307031-TL.jpg)![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/926712863-requeried-32x32.png)[Ambientes](./Ambientes)
 
