@@ -43,12 +43,13 @@ la sección.
 ## Nomenclatura de nombrado de páginas ##
 
 Para crear una página de emplea el nombre como ID en la wiki, es por ello que se deberán seguir los siguientes lineamientos al nombrar una nueva página.
-    1. La primer letra del nombre debe ser mayúscula
-    2. Los nombres de las páginas no deberán contener caracteres especiales
-    3. Los nombres de las páginas deberán emplear la notación de camello (e.g. sasasSsssAaaa).
-    4. Los nombre de las páginas deberán reemplazar los espacios en blanco por guión bajo y reservar el uso de estos para indicar cuando una página corresponde a una sub sección de otra
-    5. El nombre de una subsección puede ser abreviado en el nombre: Especificación de requerimientos de Software-> ERS.
-    6. Indica el el nombre de la página tantas subsecciones como existan: ERS_RE_Introduccion
+
+1. La primer letra del nombre debe ser mayúscula
+2. Los nombres de las páginas no deberán contener caracteres especiales
+3. Los nombres de las páginas deberán emplear la notación de camello (e.g. sasasSsssAaaa).
+4. Los nombre de las páginas deberán reemplazar los espacios en blanco por guión bajo y reservar el uso de estos para indicar cuando una página corresponde a una sub sección de otra
+5. El nombre de una subsección puede ser abreviado en el nombre: Especificación de requerimientos de Software-> ERS.
+6. Indica el el nombre de la página tantas subsecciones como existan: ERS_RE_Introduccion
 
 
 ```
