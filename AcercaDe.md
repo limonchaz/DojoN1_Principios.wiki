@@ -36,6 +36,23 @@ la sección.
 ## ¿Cómo funciona esta wiki? ##
 
 1. Clona esta wiki en tu repositorio empleando git.
+
+```
+#!git
+
+Opción 1
+1. Clonar la wiki del repositorio plantilla: git clone https://<user>@bitbucket.org/indigomx/documentacion.git/wiki
+2. Cambiar la URL de la plantilla a tu repositorio : git remote set-url origin <url-repositorioTuWikiProyecto>
+3. Subir los cambios obtenidos de la plantilla a tu wiki: git push origin master
+
+
+Opción 2
+1. Clonar la wiki del repositorio plantilla: git clone https://<user>@bitbucket.org/indigomx/documentacion.git/wiki
+2. Clonar la wiki de tu propia wiki (que actualmente no tiene nada) git clone https://<user>@bitbucket.org/indigomx/<tuProyecto>.git/wiki
+3. Copiar manualmente las páginas (archivos “.md") de la wiki plantilla a la carpeta donde colgaste tu wiki (copy/paste)
+4. Subir cambios a tu wiki: git push origin master 
+```
+
 2. Cada rol deberá atender las secciones obligatorias que le corresponden.
 3. El resto del equipo puede contribuir a cualquier sección en coordinación con el responsable asignado.
 4. La documentación deberá estar actualizada
