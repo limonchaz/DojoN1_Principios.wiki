@@ -1,4 +1,4 @@
-# ![PO.jpg](https://bitbucket.org/repo/gk5Byjk/images/3685348782-PO.jpg) ![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2088921695-requeried-32x32.png) Requerimientos Funcionales #
+# ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/2710559452-PO.jpg) ![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2088921695-requeried-32x32.png) Requerimientos Funcionales #
 
 
 ```
