@@ -34,7 +34,7 @@ requerimientos:
 
 ## ![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2088921695-requeried-32x32.png)[**3. Requisitos específicos**](./ERS_RequisitosEspecificos)
 
-## ![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2872343201-optional-32x32.png)[**4. Apéndices**]()
+## ![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2872343201-optional-32x32.png)[**4. Apéndices**]()
 
 ```
 #!Reemplazar por el contenido
