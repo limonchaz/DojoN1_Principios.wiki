@@ -3,6 +3,7 @@
 * Versión: 2.0 [Documentación ágil, que aporta valor funcional]
 * Última modificación: 13/09/2017
 * Dar: [Proceso de mejora]()
+* Referencias: [Bitbucket documentation](https://confluence.atlassian.com/display/BITBUCKET/Use+a+wiki) has more information about how using a wiki in [tuto-wiki](https://bitbucket.org/tutorials/markdowndemo). 
 
 ## Características de la Wiki
 
@@ -33,7 +34,3 @@ la sección.
 ## [Glosario Índigo](./Glosario)
 
 ## [Índice de páginas](./browse/)
-
-## Tutorial
-
-[Bitbucket documentation](https://confluence.atlassian.com/display/BITBUCKET/Use+a+wiki) has more information about how using a wiki in [tuto-wiki](https://bitbucket.org/tutorials/markdowndemo).
