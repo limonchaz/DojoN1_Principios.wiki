@@ -41,7 +41,9 @@ la sección.
 
 
 ## Nomenclatura de nombrado de páginas ##
-* Crear una página: Para crear una página de emplea el nombre como ID en la wiki, es por ello que se deberán seguir los siguientes lineamientos al nombrar una nueva página 
+
+Para crear una página de emplea el nombre como ID en la wiki, es por ello que se deberán seguir los siguientes lineamientos al nombrar una nueva página.
+
     1. La primer letra del nombre debe ser mayúscula
     2. Los nombres de las páginas no deberán contener caracteres especiales
     3. Los nombres de las páginas deberán emplear la notación de camello (e.g. sasasSsssAaaa).
