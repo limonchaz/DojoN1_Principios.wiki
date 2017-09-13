@@ -33,14 +33,15 @@ la sección.
 
 
 ## ¿Cómo funciona esta wiki? ##
-1. Cada rol deberá atender las secciones obligatorias que le corresponden
-2. El resto del equipo puede contribuir a cualquier sección en coordinación con el responsable asignado.
-3. La documentación deberá estar actualizada
-4. Clona esta wiki en tu repositorio empleando git.
+1. Clona esta wiki en tu repositorio empleando git.
+2. Cada rol deberá atender las secciones obligatorias que le corresponden.
+3. El resto del equipo puede contribuir a cualquier sección en coordinación con el responsable asignado.
+4. La documentación deberá estar actualizada
+5. Usa la nomenclatura de nombrado de páginas si decides crear una nueva
 
 
-## Nomenclatura de las páginas de la wiki ##
-    * Crear una página: Para crear una página de emplea el nombre como ID en la wiki, es por ello que se deberán seguir los siguientes lineamientos al nombrar una nueva página 
+## Nomenclatura de nombrado de páginas ##
+* Crear una página: Para crear una página de emplea el nombre como ID en la wiki, es por ello que se deberán seguir los siguientes lineamientos al nombrar una nueva página 
         1. Los nombres de las páginas no deberán contener caracteres especiales
         2. Los nombres de las páginas deberán emplear la notación de camello 
         3. Los nombre de las páginas deberán reemplazar los espacios en blanco por guión bajo y reservar el uso de estos para indicar cuando una página corresponde a una sub sección de otra
