@@ -16,20 +16,11 @@ la sección.
 * ![PM.jpg](https://bitbucket.org/repo/p49EnKq/images/2476828793-PM.jpg) **Gerente de producto**
 * ![PO.jpg](https://bitbucket.org/repo/p49EnKq/images/2325114922-PO.jpg) **Dueño del producto**
 
-## Como usar esta wiki
-
-1. Estructura de la documentación
-    1. Estandar [IEEE 830](https://bitbucket.org/indigomx/documentacion/downloads/ieee830.pdf)
-    2. [Prácticas recomendadas](https://bitbucket.org/indigomx/documentacion/downloads/IEEE%20Recommended%20Practice%20For%20Software%20Requirements%20Specifications!.pdf) para implementar el estándar [IEEE](https://www.ieee.org/index.html) 830
-2. ¿Cómo funciona esta wiki?
-3. Nomenclatura de las páginas de la wiki
-4. 
+## [Como usar esta wiki](./ComoUsarEstaWiki)
 
 ## [Glosario Índigo](./Glosario)
 
-## Índice de páginas
-
-[Índice](./browse/) de páginas en esta wiki 
+## [Índice de páginas](./browse/)
 
 ## Tutorial
 
