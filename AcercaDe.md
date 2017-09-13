@@ -46,6 +46,8 @@ la sección.
     2. Los nombres de las páginas no deberán contener caracteres especiales
     3. Los nombres de las páginas deberán emplear la notación de camello (e.g. sasasSsssAaaa).
     4. Los nombre de las páginas deberán reemplazar los espacios en blanco por guión bajo y reservar el uso de estos para indicar cuando una página corresponde a una sub sección de otra
+    5. El nombre de una subsección puede ser abreviado en el nombre: Especificación de requerimientos de Software-> ERS.
+    6. Indica el el nombre de la página tantas subsecciones como existan: ERS_RE_Introduccion
 
 
 ```
