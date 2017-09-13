@@ -6,12 +6,12 @@
 
 ## Características de la Wiki
 
-1. La wiki está conformada por secciones obligatorias y secciones opcionales, que se pueden identificar con los siguientes iconos relacionados:
+1- La wiki está conformada por secciones obligatorias y secciones opcionales, que se pueden identificar con los siguientes iconos relacionados:
 
 * ![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/3630280619-requeried-32x32.png) **Sección obligatoria**
 * ![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/1654896195-optional-32x32.png) **Sección opcional**
 
-2. Los roles de los participantes de los proyectos en Indigo (Team Leader, Product Owner, Project Manager y Equipo de Desarrollo), están representados por la imagen correspondiente.
+2- Los roles de los participantes de los proyectos en Indigo (Team Leader, Product Owner, Project Manager y Equipo de Desarrollo), están representados por la imagen correspondiente.
 
 En esta wiki, cada sección existente, es responsabilidad del rol con el que se esté relacionando 
 la sección.
