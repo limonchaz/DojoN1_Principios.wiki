@@ -1,8 +1,8 @@
 # Acerca del Estándar de Documentación #
 
-Versión: 2.0 [Documentación ágil, que aporta valor funcional]
-Última modificación: 13/09/2017
-Dar: [Proceso de mejora]()
+* Versión: 2.0 [Documentación ágil, que aporta valor funcional]
+* Última modificación: 13/09/2017
+* Dar: [Proceso de mejora]()
 
 ## Wiki features
 
