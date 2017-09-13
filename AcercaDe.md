@@ -40,7 +40,7 @@ la sección.
 3. El resto del equipo puede contribuir a cualquier sección en coordinación con el responsable asignado.
 4. La documentación deberá estar actualizada
 5. Usa la nomenclatura de nombrado de páginas si decides crear una nueva
-6. Emplea siempre rutas relativas cuando hagas referencia a páginas internas en la wiki (empleando ./NombreDeLaPagina)
+6. Emplea siempre rutas relativas cuando hagas referencia a páginas internas en la wiki (e.g. "./NombreDeLaPagina")
 
 
 ## Nomenclatura de nombrado de páginas ##
