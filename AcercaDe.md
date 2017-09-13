@@ -30,7 +30,7 @@ la sección.
 
 1. Estructura de la documentación
     1. Estandar [IEEE 830](https://bitbucket.org/indigomx/documentacion/downloads/ieee830.pdf)
-    Se utiliza como base el estándar IEEE 830, sobre el cual se evaluaron las sección que aportan valor en el desarrollo de aplicaciones en Indigo, apegados a los procesos. La premisa de la estructura en este estándar, fue evaluar el valor que aporta cada sección y cuando es obligatorio y cuando es opcional que exista, de igual forma se determinó mediante el comité el rol que es responsable de mantener actualizada y correcta la información para el resto del equipo.
+    Se utiliza como base el estándar IEEE 830, sobre el cual se evaluaron las sección que aportan valor en el desarrollo de aplicaciones en Indigo. La premisa de la estructura en este estándar, fue evaluar el valor que aporta cada sección y cuando es obligatorio y cuando es opcional que exista, de igual forma se determinó mediante el comité el rol que es responsable de mantener actualizada y correcta la información para el resto del equipo.
     2. [Prácticas recomendadas](https://bitbucket.org/indigomx/documentacion/downloads/IEEE%20Recommended%20Practice%20For%20Software%20Requirements%20Specifications!.pdf) para implementar el estándar [IEEE](https://www.ieee.org/index.html) 830
     Se proporciona como referencia el documento de "Prácticas recomendadas" para tener una definición clara y precisa de cada sección.
     
