@@ -30,15 +30,26 @@ la sección.
 
 1. Fundamentos de esta documentación
     1. Se utiliza como base el estándar [IEEE 830](https://bitbucket.org/indigomx/documentacion/downloads/ieee830.pdf), sobre el cual se evaluaron las secciones que aportan valor en el desarrollo de aplicaciones en Indigo. La premisa de la estructura en este estándar es: **Desarrollar las secciones marcadas como obligatorias porque aportan valor e implementar las secciones opcionales, solo si se consideran útiles en el contexto de cada proyecto**. 
-    3. Se determinó mediante el comité, el rol que es responsable de mantener actualizada y correcta la información para el resto del equipo.
-    2. Se proporciona como referencia el documento [Prácticas recomendadas](https://bitbucket.org/indigomx/documentacion/downloads/IEEE%20Recommended%20Practice%20For%20Software%20Requirements%20Specifications!.pdf) para tener una definición clara y precisa de cada sección.
+    3. Se determinó mediante el comité, el rol que es responsable de mantener la información: actualizada y correcta para el resto del equipo (se indica mediante el ícono del lado izquierdo en casa sección).
+    2. Se proporciona como referencia el documento [Prácticas recomendadas](https://bitbucket.org/indigomx/documentacion/downloads/IEEE%20Recommended%20Practice%20For%20Software%20Requirements%20Specifications!.pdf) para tener una definición clara y precisa de cada sección (consúltalo si existen dudas).
 2. Estructura de la documentación    
 3. ¿Cómo funciona esta wiki?
 4. Nomenclatura de las páginas de la wiki
-    * Nombrar una página: 
+    * Crear una página: Para crear una página de emplea el nombre como ID en la wiki, es por ello que se deberán seguir los siguientes lineamientos al nombrar una nueva página 
         1. Los nombres de las páginas no deberán contener caracteres especiales
-        2. Los nombres de las páginas deberán emplear la notación de camello
+        2. Los nombres de las páginas deberán emplear la notación de camello 
         3. Los nombre de las páginas deberán reemplazar los espacios en blanco por guión bajo y reservar el uso de estos para indicar cuando una página corresponde a una sub sección de otra
+
+
+```
+#!Ejemplo: no boorar el contenido
+
+Pagina: NuevaPagina
+ERS_Introduccion -> Corresponde a una subsección del ERS llamada Introduccion (sin caracteres especiales) 
+ERS_InterfaceDeUsuario -> Corresponde a una subsección del ERS llamada InterfaceDeUsuario (sin caracteres especiales, usando guión bajo en lugar de espacio en blanco y notación de camello). 
+```
+
+
 5. 
 
 ## [Glosario Índigo](./Glosario)
