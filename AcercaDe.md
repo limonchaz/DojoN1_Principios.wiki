@@ -8,9 +8,9 @@
 
 Los roles de los participantes de los proyectos en Indigo (Team Leader, Product Owner, Project Manager y Equipo de Desarrollo), están representados por la imagen correspondiente.
 
-**En esta wiki, cada sección existente, es responsabilidad del rol con el que se esté relacionando 
+En esta wiki, cada sección existente, es responsabilidad del rol con el que se esté relacionando 
 la sección.
-**
+
 
 * ![Team.jpg](https://bitbucket.org/repo/p49EnKq/images/1705497919-Team.jpg) **Miembros del equipo de desarrollo** 
 * ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/3614276490-TL.jpg) **Líder técnico**
@@ -26,6 +26,10 @@ la sección.
 3 Nomenclatura de las páginas de la wiki
 4 
 
+## Índice de páginas
+
 [Índice](./browse/) de páginas en esta wiki 
+
+## Tutorial
 
 [Bitbucket documentation](https://confluence.atlassian.com/display/BITBUCKET/Use+a+wiki) has more information about how using a wiki in [tuto-wiki](https://bitbucket.org/tutorials/markdowndemo).
