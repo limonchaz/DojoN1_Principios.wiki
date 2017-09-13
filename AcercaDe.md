@@ -28,11 +28,10 @@ la sección.
 
 ## Como usar esta wiki
 
-1. Estructura de la documentación
+1. Fundamentos de esta documentación
     1. Se utiliza como base el estándar [IEEE 830](https://bitbucket.org/indigomx/documentacion/downloads/ieee830.pdf), sobre el cual se evaluaron las secciones que aportan valor en el desarrollo de aplicaciones en Indigo. La premisa de la estructura en este estándar es: **Desarrollar las secciones marcadas como obligatorias porque aportan valor e implementar las secciones opcionales, solo si se consideran útiles en el contexto de cada proyecto**. 
     3. Se determinó mediante el comité, el rol que es responsable de mantener actualizada y correcta la información para el resto del equipo.
-    2. [Prácticas recomendadas](https://bitbucket.org/indigomx/documentacion/downloads/IEEE%20Recommended%20Practice%20For%20Software%20Requirements%20Specifications!.pdf) para implementar el estándar [IEEE](https://www.ieee.org/index.html) 830
-    Se proporciona como referencia el documento de "Prácticas recomendadas" para tener una definición clara y precisa de cada sección.
+    2. Se proporciona como referencia el documento [Prácticas recomendadas](https://bitbucket.org/indigomx/documentacion/downloads/IEEE%20Recommended%20Practice%20For%20Software%20Requirements%20Specifications!.pdf) para tener una definición clara y precisa de cada sección.
 2. Estructura de la documentación    
 3. ¿Cómo funciona esta wiki?
 4. Nomenclatura de las páginas de la wiki
