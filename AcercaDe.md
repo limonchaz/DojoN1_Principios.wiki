@@ -11,7 +11,6 @@ Los roles de los participantes de los proyectos en Indigo (Team Leader, Product 
 En esta wiki, cada sección existente, es responsabilidad del rol con el que se esté relacionando 
 la sección.
 
-
 * ![Team.jpg](https://bitbucket.org/repo/p49EnKq/images/1705497919-Team.jpg) **Miembros del equipo de desarrollo** 
 * ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/3614276490-TL.jpg) **Líder técnico**
 * ![PM.jpg](https://bitbucket.org/repo/p49EnKq/images/2476828793-PM.jpg) **Gerente de producto**
@@ -19,12 +18,14 @@ la sección.
 
 ## Como usar esta wiki
 
-1 Estructura de la documentación
-    1 Estandar [IEEE 830](https://bitbucket.org/indigomx/documentacion/downloads/ieee830.pdf)
-    2 [Prácticas recomendadas](https://bitbucket.org/indigomx/documentacion/downloads/IEEE%20Recommended%20Practice%20For%20Software%20Requirements%20Specifications!.pdf) para implementar el estándar [IEEE](https://www.ieee.org/index.html) 830
-2 ¿Cómo funciona esta wiki?
-3 Nomenclatura de las páginas de la wiki
-4 
+1. Estructura de la documentación
+    1. Estandar [IEEE 830](https://bitbucket.org/indigomx/documentacion/downloads/ieee830.pdf)
+    2. [Prácticas recomendadas](https://bitbucket.org/indigomx/documentacion/downloads/IEEE%20Recommended%20Practice%20For%20Software%20Requirements%20Specifications!.pdf) para implementar el estándar [IEEE](https://www.ieee.org/index.html) 830
+2. ¿Cómo funciona esta wiki?
+3. Nomenclatura de las páginas de la wiki
+4. 
+
+## [Glosario Índigo](./Glosario)
 
 ## Índice de páginas
 
