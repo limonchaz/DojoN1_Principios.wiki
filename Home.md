@@ -1,6 +1,5 @@
-# Bienvenido a la documentación del proyecto ![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2297142536-requeried-32x32.png)[NOMBRE_DEL_PROYECTO]
+# Bienvenido a la documentación del proyecto ![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2297142536-requeried-32x32.png)[NOMBRE_DEL_PROYECTO] | [Índice de páginas](./browse/)
 
-[Índice de páginas](./browse/)
 
 ## ![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/3630280619-requeried-32x32.png)Descripción del proyecto
 
