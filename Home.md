@@ -41,3 +41,5 @@ se puede crear una página para tener un acceso rápido a las minutas en un orde
 Solo cuando el proceso/procesos default sea modificado se generará la página a la que se deberá consultar para ver la info.
 En caso de tratarse de un workflow estandarizado en Indigo se usará el link a la imagen del git workflow en drive o bitbucket
 ```
+
+## ![Team.jpg](https://bitbucket.org/repo/p49EnKq/images/1705497919-Team.jpg)![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/1654896195-optional-32x32.png)[Acuerdos del equipo](./AcuerdosEquipo)
