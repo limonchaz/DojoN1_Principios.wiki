@@ -17,3 +17,7 @@ Si el equipo realiza alguna modificación al formato estándar de la reunión de
 ```
 
 ## Reunión semanal de status: Todos los martes: [00:00 am]
+
+El objetivo principal de esta reunión es verificar avances, riesgos y estrategías en el proyecto.
+
+Deberá asistir siempre el PO acompañado al menos de un miembro del equipo (que no necesariamente deberá ser siempre el la misma persona).
