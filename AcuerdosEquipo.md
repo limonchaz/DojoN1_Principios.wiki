@@ -1,0 +1,17 @@
+# ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/339215634-TL.jpg) ![Team.jpg](https://bitbucket.org/repo/p49EnKq/images/795805988-Team.jpg) ![optional-32x32.png](https://bitbucket.org/repo/p49EnKq/images/2872343201-optional-32x32.png) Acuerdos del Equipo #
+
+## Reuniones diarias: Todos los días a las: [9:30 am]
+
+El objetivo de las reuniones diarias es que cada integrante del equipo responda las siguientes preguntas:
+
+* ¿Qué hice ayer?
+* ¿Qué voy a hacer hoy?
+* ¿Qué impedimentos tengo para hacer lo comentado?
+
+El formado más común es realizar la reunión a la hora específicada en el lugar definido, permanecer de pie y no emplear el tiempo de todos en temas específicos que se pueden revisar con la persona involucrada, el tiempo promedio de esta reunión es de 10 a 15 min, dependiendo del número de integrantes de cada equipo.
+
+```
+#!Reemplazar contenido
+Si el equipo realiza alguna modificación al formato estándar de la reunión deberá describirlo.
+
+```
