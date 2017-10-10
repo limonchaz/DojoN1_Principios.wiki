@@ -1,6 +1,6 @@
 # ![TL.jpg](https://bitbucket.org/repo/p49EnKq/images/339215634-TL.jpg) ![Team.jpg](https://bitbucket.org/repo/p49EnKq/images/795805988-Team.jpg) ![requeried-32x32.png](https://bitbucket.org/repo/p49EnKq/images/4215682422-requeried-32x32.png) Acuerdos del Equipo #
 
-## Reuniones diarias: Todos los días a las: [00:00 am]
+## **Reuniones diarias: Todos los días a las: [00:00 am]**
 
 El objetivo de las reuniones diarias es que cada integrante del equipo responda las siguientes preguntas:
 
@@ -16,7 +16,7 @@ Si el equipo realiza alguna modificación al formato estándar de la reunión de
 
 ```
 
-## Reunión semanal de status: Todos los martes: [00:00 am]
+## **Reunión semanal de status: Todos los martes: [00:00 am]**
 
 El objetivo principal de esta reunión es verificar avances, riesgos y estrategías en el proyecto (La reunión semanal siempre es presencial).
 
