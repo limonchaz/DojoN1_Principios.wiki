@@ -15,3 +15,5 @@ El formado más común es realizar la reunión a la hora especificada en el luga
 Si el equipo realiza alguna modificación al formato estándar de la reunión deberá describirlo.
 
 ```
+
+## Reunión semanal de status: Todos los martes: [00:00 am]
