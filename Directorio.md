@@ -4,7 +4,11 @@ Esta sección contiene los nombres de todas las personas relacionadas al proyect
 
 Los datos deberán mantenerse vigentes.
 
+## Canal de slack del proyecto: [Slack](URL)
+
+
 ```
+
 #!Reemplazar por el contenido
 
 Se recomienda los datos de la tabla pero se deberá agregar tantos como sean requeridos y eliminar los que no sean utilizados, incluso de ser requerido, se puede generar otro directorio muy particular del proyecto (de clientes por ejemplo).
